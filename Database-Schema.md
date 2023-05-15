@@ -12,15 +12,15 @@
 | hashed_password  | string    | not null,                 |
 | profile_image    | string    | not null,                 |
 
-## `songs`
+## `products`
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title       | string    | not null              |
-| artist      | integer   | not null              |
-| aws_song_url| string    | not null              |
-| uploader_id | integer   | not null, foreign Key |
+| name        | string    | not null              |
+| product_url | string    | not null              |
+| user_id     | integer   | not null, foreign Key |
+| price       | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
