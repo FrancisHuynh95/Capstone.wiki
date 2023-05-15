@@ -31,9 +31,9 @@
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| review        | string    | not null, foreign key          |
+| review        | string    | not null,           |
 | star_rating   | integer   | not null, foreign key          |
-| user_id       | datetime  | not null              |
+| user_id       | integer   | not null              |
 
 * `user_id` references `users` table
 
