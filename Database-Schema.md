@@ -39,27 +39,28 @@
 
 * `user_id` references `users` table
 
-## `playlist_songs`
+## `reviews`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| song_id       | integer   | not null, foreign key          |
-| Playlist_id   | integer   | not null, foreign key          |
+| review        | string    | not null, foreign key          |
+| star_rating   | integer   | not null, foreign key          |
+| user_id       | datetime  | not null              |
 
-* `song_id` references `songs` table
-* `playlist_id` references `playlists` table
+* `user_id` references `users` table
 
 
-## `song_likes`
+## `cart`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
-| song_id       | integer   | not null, foreign key          |
+| product_id    | integer   | not null, foreign key          |
 | user_id       | integer   | not null, foreign key          |
 
-
+* `user_id` references `users` table
+* `product_id` referenced `product` table
 
 * `user_id` references `users` table
 * `song_id` references `songs` table
