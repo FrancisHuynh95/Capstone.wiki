@@ -35,5 +35,5 @@ Keebsy is an e-commerce platform focusing on custom mechanical keyboards. Users 
 * Any user can filter the products by category. 
 
 
-##8 Saved Items
+## 8. Saved Items
 * Logged in users are able to add items to a saved items category
