@@ -24,7 +24,7 @@
 | created_at  | datetime  | not null              |
 | updated-at  | datetime  | not null              |
 
-* `uploader_id` references `users` table
+* `user_id` references `users` table
 
 ## `reviews`
 
