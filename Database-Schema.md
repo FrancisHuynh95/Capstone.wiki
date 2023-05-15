@@ -32,7 +32,7 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | review        | string    | not null,           |
-| star_rating   | integer   | not null, foreign key          |
+| star_rating   | integer   | not null,           |
 | user_id       | integer   | not null, foreign key          |
 
 * `user_id` references `users` table
@@ -50,5 +50,4 @@
 * `product_id` referenced `product` table
 
 * `user_id` references `users` table
-* `song_id` references `songs` table
-* `song_id` and `user_id` are unique combinations 
+* `product_id` references `product` table
