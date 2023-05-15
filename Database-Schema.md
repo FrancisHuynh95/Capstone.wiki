@@ -26,19 +26,6 @@
 
 * `uploader_id` references `users` table
 
-## `playlists`
-
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| user_id       | string    | not null, foreign Key |
-| name          | integer   | not null              |
-| playlist_image| integer   | not null              |
-| created_at    | datetime  | not null              |
-| updated-at    | datetime  | not null              |
-
-* `user_id` references `users` table
-
 ## `reviews`
 
 | column name   | data type | details                        |
