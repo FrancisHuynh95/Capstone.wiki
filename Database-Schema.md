@@ -1,5 +1,12 @@
 # **Database Schema**
 
+
+
+![models](https://github.com/FrancisHuynh95/Capstone/assets/116605438/629b438d-0be2-4f02-86d2-fa6e1b8fb7e1)
+
+
+
+
 ## `users`
 
 | column name | data type | details                   |
