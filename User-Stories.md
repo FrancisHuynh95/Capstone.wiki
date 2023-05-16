@@ -78,9 +78,23 @@
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
 ### Viewing Product Listings
-
+ * As a logged in _or_ logged out user, I want to be able to view a selection of products.
+ * When I navigate to the '/' page:
+  ** I will be greeted with a page full of products.
+  ** When I click on a products:
+    ** I will be navigated to '/products/:productId' which will lead me to a page specifically for the product
+      ** The product page will include the product's name, description, price, pictures of the product, reviews.
 
 ### Updating Product Listings
-
+ * As a logged in user, I want to be able to make updates to product listings.
+   * When I navigate to '/products/:productId'; there will be an option to update the product listing.
+   * Upon clicking the update button: 
+     * I will be redirected to a form which I will be able to update the product listing.
 
 ### Deleting Product Listings
+ * As a logged in user, I want to be able to delete product listings.
+   * When I navigate to '/products/:productId'; there will be an option to delete the product listing.
+   * Upon clicking the delete button:
+     * A modal will appear confirming if I really want to delete the product listing.
+       * Upon confirmation, the product will be deleted.
+       * Upon cancellation, the modal will close. 
