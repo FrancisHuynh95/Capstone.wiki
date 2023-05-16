@@ -10,7 +10,7 @@ Keebsy is an e-commerce platform focusing on custom mechanical keyboards. Users 
 
 ## 2. Hosting on Render
 
-## 3. Posts
+## 3. Reviews
 * Logged in users can leave reviews for products.
 * Logged in users can make edits and delete their own reviews.
 * All users are able to see reviews left for a product.
