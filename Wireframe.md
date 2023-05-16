@@ -11,12 +11,14 @@
 ## Homepage not signed in
 
 
-![HomePage](https://github.com/FrancisHuynh95/Capstone/assets/116605438/dff2717a-386b-440d-9e2e-84d4f17973f3)
+![HomePage](https://github.com/FrancisHuynh95/Capstone/assets/116605438/82d0f84d-d359-484e-a0af-f73162d77a5f)
+
 
 
 ## Homepage signed  in
 
-![HomePage Signed In](https://github.com/FrancisHuynh95/Capstone/assets/116605438/800b82d6-dee2-445a-ab2f-19e5e657e551)
+
+![HomePage Signed In](https://github.com/FrancisHuynh95/Capstone/assets/116605438/049f6ef2-7a7f-46d1-bedb-399ea5349e8d)
 
 
 ## Product Details
